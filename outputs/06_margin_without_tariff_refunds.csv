@@ -1,0 +1,10 @@
+name,fiscal_quarter,margin_2025_pct,margin_2026_pct,refund_musd,margin_2026_ex_refunds_pct,change_pts,change_ex_refunds_pts
+Kohl's,1,43.3,43.1,0,43.1,-0.2,-0.2
+Kohl's,2,43.3,46.1,100,43.3,2.9,0.0
+Kohl's,3,42.4,44.0,45,42.8,1.6,0.4
+Macy's,1,41.7,41.5,0,41.5,-0.1,-0.1
+Macy's,2,42.0,43.7,98,41.8,1.7,-0.2
+Macy's,3,41.9,42.4,15,42.1,0.5,0.2
+Target,1,28.2,29.0,0,29.0,0.8,0.8
+Target,2,29.0,33.7,994,29.9,4.7,0.9
+Target,3,28.2,30.5,301,29.4,2.3,1.2
