@@ -1,0 +1,11 @@
+company_id,fiscal_year,fiscal_quarter,item,gross_margin_effect_musd,operating_income_effect_musd,source
+KSS,2025,2,Legal settlement gain,0,129,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526365860/d171200dex991.htm
+KSS,2025,2,Impairments and store closing costs,0,-11,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526365860/d171200dex991.htm
+KSS,2025,3,Impairments and store closing costs,0,-4,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526473133/d168523dex991.htm
+KSS,2026,2,Tariff refunds,100,100,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526365860/d171200dex991.htm
+KSS,2026,3,Tariff refunds,45,45,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526473133/d168523dex991.htm
+KSS,2026,3,Real estate gain,0,61,https://www.sec.gov/Archives/edgar/data/0000885639/000119312526473133/d168523dex991.htm
+TGT,2026,2,Tariff refunds,994,994,https://www.sec.gov/Archives/edgar/data/0000027419/000002741926000034/a2026q2ex-99.htm
+TGT,2026,3,Tariff refunds,301,301,https://www.sec.gov/Archives/edgar/data/0000027419/000002741926000051/a2026q3ex-99.htm
+M,2026,2,Tariff refunds,98,98,https://www.fool.com/earnings/call-transcripts/2026/09/10/macys-m-q2-2026-earnings-call-transcript/
+M,2026,3,Tariff refunds,15,15,https://www.sec.gov/Archives/edgar/data/0000794367/000162828026076721/m-20261031.htm
