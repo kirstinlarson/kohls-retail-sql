@@ -1,6 +1,6 @@
 # Is Kohl's Really Turning Around? (SQL)
 
-A SQL analysis of Kohl's results from fiscal 2019 to the third quarter of fiscal 2026, compared with Target and Macy's.
+A SQL + Tableau analysis of Kohl's results from fiscal 2019 to the third quarter of fiscal 2026, compared with Target and Macy's.
 
 > Independent student project. Not affiliated with or endorsed by Kohl's, Target or Macy's. Not investment advice.
 
@@ -12,7 +12,7 @@ Kohl's, based in Menomonee Falls, Wisconsin, reported growing sales and higher m
 ## Tableau dashboard
 ![Tableau dashboard showing revenue growth for Kohl's, Macy's and Target, and Kohl's margin change with and without tariff refunds](outputs/tableau_dashboard.png)
 
-Growth is back, but without tariff refunds, Kohl's margin barely improved. To explore the dashboard, download the [Tableau workbook](outputs/kohls_turnaround.twbx).
+Growth is back, but without tariff refunds, Kohl's margin barely improved. To explore the dashboard, download the [Tableau workbook](outputs/Kohls%20Turnaround.twbx).
 ## Key findings
 1. **Growth is back, barely.** Kohl's revenue rose 1.8% in Q3 2026, after 18 straight quarters of decline. Target grew 7.1% in the same quarter and Macy's 0.3%.
 2. **Refunds explain most of the margin gain.** Gross margin rose 2.9 points in Q2 and 1.6 points in Q3. Without tariff refunds, the gains were 0.0 and 0.4 points. Target's margin still rose 0.9 and 1.2 points without its refunds.
