@@ -223,17 +223,33 @@ WHERE g.yoy IS NOT NULL
 ORDER BY g.fiscal_year, g.fiscal_quarter, growth_rank;
 
 -- name: 12_tableau_quarterly
--- One flat table to connect to Tableau.
+-- One flat table to connect to Tableau. Tableau calculates growth and margins from these columns.
+WITH refunds AS (
+    SELECT company_id, fiscal_year, fiscal_quarter, SUM(gross_margin_effect_musd) AS refund_musd
+    FROM one_time_items
+    WHERE item = 'Tariff refunds'
+    GROUP BY company_id, fiscal_year, fiscal_quarter
+)
 SELECT
     c.name AS company,
     q.fiscal_year,
     q.fiscal_quarter,
     q.fiscal_year || ' Q' || q.fiscal_quarter AS period,
     ROUND(q.total_revenue) AS revenue_musd,
+    ROUND(ly.total_revenue) AS revenue_last_year_musd,
     ROUND(q.total_revenue - q.cost_of_sales) AS gross_profit_musd,
+    COALESCE(r.refund_musd, 0) AS tariff_refund_musd,
     ROUND(q.operating_income) AS operating_income_musd,
     ROUND(q.inventory) AS inventory_musd
 FROM quarterly AS q
 JOIN companies AS c ON c.company_id = q.company_id
-WHERE q.fiscal_year >= 2022
+LEFT JOIN quarterly AS ly
+  ON  ly.company_id = q.company_id
+  AND ly.fiscal_year = q.fiscal_year - 1
+  AND ly.fiscal_quarter = q.fiscal_quarter
+LEFT JOIN refunds AS r
+  ON  r.company_id = q.company_id
+  AND r.fiscal_year = q.fiscal_year
+  AND r.fiscal_quarter = q.fiscal_quarter
+WHERE q.fiscal_year >= 2023
 ORDER BY c.name, q.fiscal_year, q.fiscal_quarter;
